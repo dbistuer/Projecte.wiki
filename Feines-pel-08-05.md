@@ -8,12 +8,12 @@
 > Gerard Monsó (si he de fer algun altre apartat cap mena de problema)
 
 * CRUD  Pelis
-> ?
+> Dani
 * CRUD Cines
-> ?
+> Alex
 * CRUD Sales (sobre cine)
-> ?
+> Adria
 * Compra de Tickets (sense )
-> ?
+> Marc
 
 PD: Els testos els ha de fer cadascú la part que li toca.
