@@ -1,9 +1,19 @@
 * Tipus d'usuari ADMIN
-> * CRUD  Pelis
-> * CRUD Cines
-> * CRUD Sales (sobre cine)
-
 * Tipus d'usuari NORMAL (el que ara hi ha)
-> * Compra de Tickets (sense )
+
+> Marc Vivas (te algo fet de la pràctica anterior)
 
 * API amb AJAX (llista de pel·lícules a la home )
+
+> Gerard Monsó (si he de fer algun altre apartat cap mena de problema)
+
+* CRUD  Pelis
+> ?
+* CRUD Cines
+> ?
+* CRUD Sales (sobre cine)
+> ?
+* Compra de Tickets (sense )
+> ?
+
+PD: Els testos els ha de fer cadascú la part que li toca.
